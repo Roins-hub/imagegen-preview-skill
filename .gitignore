@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.env
+env.txt
+*env*.txt
+image-gen-env.txt
+output/
+tmp/
+generated_images/

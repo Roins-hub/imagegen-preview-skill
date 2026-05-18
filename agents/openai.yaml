@@ -1,0 +1,4 @@
+interface:
+  display_name: "Imagegen Preview"
+  short_description: "Generate GPT image previews from third-party API env files."
+  default_prompt: "Use $imagegen-preview with my env.txt to generate and preview an image."
